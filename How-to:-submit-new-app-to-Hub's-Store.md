@@ -47,14 +47,12 @@ see example:
 ![image](https://github.com/user-attachments/assets/f74ed1d7-e293-4a95-9324-bacccb6ba5e9)
 
 
-
-## Submit 
-getAlby/hub/tree/master/frontend/src/components/SuggestedAppData.tsx
-
-
 Make sure to include your app in the alphabetical order
+
 Make sure your new lines of code corresponds to the file structure, and there is no interpunction missing
+
 Make sure to add line `import yourapp from "src/assets/suggested-apps/yourapp.png";` after necessary modifications in the front section of `SuggestedAppData.tsx`
+
 Don't be afraid to make mistakes!
 
 ***
@@ -62,5 +60,7 @@ Don't be afraid to make mistakes!
 💙 Thank you for your #opensource contribution! 
 
 Join [Discord](https://discord.nwc.dev) server of NWC app developers and users
+
 [List of all compatible NWC apps](https://github.com/getAlby/awesome-nwc)
+
 [Alby Discover](https://getalby.com/discover) - explore the world of Bitcoin Ligthning & Nostr apps
