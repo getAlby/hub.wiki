@@ -7,7 +7,7 @@ Alby Hub is completely open-source. If you want to submit new app to the Hub's S
 
 
 
-# 1. Prepare information about submitted app
+# Prepare information about submitted app
 
 **id:** 
 simplified name of the app, with hyphens instead of spaces, _ie: **"your-app"**_
@@ -33,13 +33,14 @@ This information will be used to render a card like this:
 ### Example final effect:
 ![image](https://github.com/user-attachments/assets/ba08db39-3fc5-46ba-8519-25619131dced)
 
+
 # Work on a fork of getalby/hub master branch
 
-Upload the logo file to `src/assets/suggested-apps/`
+Upload the logo file to `src/assets/suggested-apps/` ([link to master](https://github.com/getAlby/hub/tree/master/frontend/src/assets/suggested-apps))
 
-Edit the `/tree/master/frontend/src/components/SuggestedAppData.tsx` file 
+Edit the `/tree/master/frontend/src/components/SuggestedAppData.tsx` file ([link to master](https://github.com/getAlby/hub/blob/master/frontend/src/components/SuggestedAppData.tsx))
 
-Create new object `yourapp `and fill it with necessary info, according to the existing structure.
+Create new object `yourapp `and fill it with the app info, according to the existing structure.
 
 see example: 
 
@@ -51,13 +52,10 @@ see example:
 getAlby/hub/tree/master/frontend/src/components/SuggestedAppData.tsx
 
 
-
-
-7. Add line `import damus from "src/assets/suggested-apps/nodewallet.png";` in the front section of `SuggestedAppData.tsx`
-
-
-
-
+Make sure to include your app in the alphabetical order
+Make sure your new lines of code corresponds to the file structure, and there is no interpunction missing
+Make sure to add line `import yourapp from "src/assets/suggested-apps/yourapp.png";` after necessary modifications in the front section of `SuggestedAppData.tsx`
+Don't be afraid to make mistakes!
 
 ***
 
