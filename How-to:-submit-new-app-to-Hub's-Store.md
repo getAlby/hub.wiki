@@ -10,9 +10,9 @@ Alby Hub is completely open-source. If you want to submit new app to the Hub's S
 # 1. Prepare information about submitted app
 
 **id:** 
-simplified name of the app, with hyphens instead of spaces, _ie: **"node-wallet"**_
+simplified name of the app, with hyphens instead of spaces, _ie: **"your-app"**_
 
-**title:** Name of submitted app, _ie: **"Node Wallet"**_
+**title:** Name of submitted app, _ie: **"Your App"**_
 
 **description:** One sentence description of the app, max 30 characters
 
@@ -21,30 +21,36 @@ simplified name of the app, with hyphens instead of spaces, _ie: **"node-wallet"
 **playLink:** Link go Google Play marketplace; optional
 
 **appleLink:** Link go Apple App Store; optional
+
 **zapStoreLink:** Link to Zap Store; optional
+
 **guide:** Short, step-by-step instructions on how to link submitted app, via NWC connection secret provided by Alby Hub, formatted with HTML
 
 **logo:**
 A .png file displaying logo of submitted app; dimensions 200x200; compressed below 2kB; filename "`id`.png"
 
 This information will be used to render a card like this:
-### example card
-![image](https://github.com/user-attachments/assets/6d00efbc-a909-4bb5-a419-5805df77874d)
-
-# Create fork of getalby/hub master branch
-
-Upload the image file to `src/assets/suggested-apps/`
-Edit the `/tree/master/frontend/src/components/SuggestedAppData.tsx` file
-
 ### Example final effect:
 ![image](https://github.com/user-attachments/assets/ba08db39-3fc5-46ba-8519-25619131dced)
 
+# Work on a fork of getalby/hub master branch
 
-getAlby/hub/tree/master/frontend/src/components/SuggestedAppData.tsx
+Upload the logo file to `src/assets/suggested-apps/`
+
+Edit the `/tree/master/frontend/src/components/SuggestedAppData.tsx` file 
+
+Create new object `yourapp `and fill it with necessary info, according to the existing structure.
 
 see example: 
 
 ![image](https://github.com/user-attachments/assets/f74ed1d7-e293-4a95-9324-bacccb6ba5e9)
+
+
+
+## Submit 
+getAlby/hub/tree/master/frontend/src/components/SuggestedAppData.tsx
+
+
 
 
 7. Add line `import damus from "src/assets/suggested-apps/nodewallet.png";` in the front section of `SuggestedAppData.tsx`
