@@ -1,0 +1,51 @@
+Alby Hub's App Store is a list of ready-to-use, interesting software and websites that can be connected to your Hub to programmatically use your sats in an easy and controlled way. Thanks to open protocol [NWC](https://nwc.dev), Alby Hub can be used by multiple apps and people.
+
+
+
+Alby Hub is completely open-source. If you want to submit new app to the Hub's Store, please do it directly to its code, becoming our contributor. Please follow steps below:
+
+
+
+# 1. Prepare information about submitted app
+
+**id:** 
+simplified name of the app, with hyphens instead of spaces, _ie: **"node-wallet"**_
+
+**title:** Name of submitted app, _ie: **"Node Wallet"**_
+
+**description:** One sentence description of the app, max 30 characters
+
+**webLink:** URL to homepage of the app/project
+
+**playLink:** Link go Google Play marketplace; optional
+
+**appleLink:** Link go Apple App Store; optional
+**zapStoreLink:** Link to Zap Store; optional
+**guide:** Short, step-by-step instructions on how to link submitted app, via NWC connection secret provided by Alby Hub, formatted with HTML
+
+**logo:**
+A .png file displaying logo of submitted app; dimensions 200x200; compressed below 2kB; filename "`id`.png"
+
+2. Create fork of getalby/hub master branch
+
+Example final effect:
+![image](https://github.com/user-attachments/assets/ba08db39-3fc5-46ba-8519-25619131dced)
+
+
+getAlby/hub/tree/master/frontend/src/components/SuggestedAppData.tsx
+
+see example: 
+![image](https://github.com/user-attachments/assets/f74ed1d7-e293-4a95-9324-bacccb6ba5e9)
+
+
+7. Add line `import damus from "src/assets/suggested-apps/damus.png";`
+
+
+![image](https://github.com/user-attachments/assets/6d00efbc-a909-4bb5-a419-5805df77874d)
+
+
+💙 Thank you for your #opensource contribution! 
+
+Join [Discord](https://discord.nwc.dev) server of NWC app developers and users
+[List of all compatible NWC apps](https://github.com/getAlby/awesome-nwc)
+[Alby Discover](https://getalby.com/discover) - explore the world of Bitcoin Ligthning & Nostr apps
