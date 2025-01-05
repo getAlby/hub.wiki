@@ -1,5 +1,6 @@
 Alby Hub's App Store is a list of ready-to-use, interesting software and websites that can be connected to your Hub to programmatically use your sats in an easy and controlled way. Thanks to open protocol [NWC](https://nwc.dev), Alby Hub can be used by multiple apps and people.
 
+![image](https://github.com/user-attachments/assets/ee1ceb9d-4e52-4a76-9cd0-c65a90e2fc34)
 
 
 Alby Hub is completely open-source. If you want to submit new app to the Hub's Store, please do it directly to its code, becoming our contributor. Please follow steps below:
@@ -27,14 +28,15 @@ simplified name of the app, with hyphens instead of spaces, _ie: **"node-wallet"
 A .png file displaying logo of submitted app; dimensions 200x200; compressed below 2kB; filename "`id`.png"
 
 This information will be used to render a card like this:
+### example card
 ![image](https://github.com/user-attachments/assets/6d00efbc-a909-4bb5-a419-5805df77874d)
 
 # Create fork of getalby/hub master branch
 
-You will need to upload image file to a 
+Upload the image file to `src/assets/suggested-apps/`
 Edit the `/tree/master/frontend/src/components/SuggestedAppData.tsx` file
 
-## Example final effect:
+### Example final effect:
 ![image](https://github.com/user-attachments/assets/ba08db39-3fc5-46ba-8519-25619131dced)
 
 
@@ -45,11 +47,13 @@ see example:
 ![image](https://github.com/user-attachments/assets/f74ed1d7-e293-4a95-9324-bacccb6ba5e9)
 
 
-7. Add line `import damus from "src/assets/suggested-apps/damus.png";`
+7. Add line `import damus from "src/assets/suggested-apps/nodewallet.png";` in the front section of `SuggestedAppData.tsx`
 
 
 
 
+
+***
 
 💙 Thank you for your #opensource contribution! 
 
