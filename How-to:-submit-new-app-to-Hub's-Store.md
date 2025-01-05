@@ -26,22 +26,29 @@ simplified name of the app, with hyphens instead of spaces, _ie: **"node-wallet"
 **logo:**
 A .png file displaying logo of submitted app; dimensions 200x200; compressed below 2kB; filename "`id`.png"
 
-2. Create fork of getalby/hub master branch
+This information will be used to render a card like this:
+![image](https://github.com/user-attachments/assets/6d00efbc-a909-4bb5-a419-5805df77874d)
 
-Example final effect:
+# Create fork of getalby/hub master branch
+
+You will need to upload image file to a 
+Edit the `/tree/master/frontend/src/components/SuggestedAppData.tsx` file
+
+## Example final effect:
 ![image](https://github.com/user-attachments/assets/ba08db39-3fc5-46ba-8519-25619131dced)
 
 
 getAlby/hub/tree/master/frontend/src/components/SuggestedAppData.tsx
 
 see example: 
+
 ![image](https://github.com/user-attachments/assets/f74ed1d7-e293-4a95-9324-bacccb6ba5e9)
 
 
 7. Add line `import damus from "src/assets/suggested-apps/damus.png";`
 
 
-![image](https://github.com/user-attachments/assets/6d00efbc-a909-4bb5-a419-5805df77874d)
+
 
 
 💙 Thank you for your #opensource contribution! 
